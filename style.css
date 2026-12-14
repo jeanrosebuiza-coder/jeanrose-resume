@@ -1,90 +1,148 @@
-body {
-    margin: 0;
-    font-family: Arial;
-    background: #f2f2f2;
-    text-align: center;
+
+/* GENERAL STYLE */
+* {
+    box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    text-align: center;
+    min-width: 320px;
+    overflow-x: hidden;
+}
+
+/* HEADER */
 .header {
     background: #a78bfa;
     color: white;
     text-align: center;
-    padding: 50px 15px 30px 15px;
+    padding: 60px 20px 45px;
 }
 
 .header h1 {
-    margin: 0;
-    font-size: 32px;
+    margin: 0 auto 20px;
+    font-size: 38px;
+    line-height: 1.2;
+    max-width: 650px;
 }
 
+.header p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* NAVIGATION */
 .nav {
     background: #333;
     text-align: center;
-    padding: 12px;
+    padding: 15px 5px;
     position: sticky;
     top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .nav a {
     color: #c4b5fd;
     text-decoration: none;
-    margin: 0 12px;
+    font-size: 18px;
     font-weight: bold;
+    padding: 5px 10px;
 }
 
+.nav a:hover {
+    color: white;
+}
+
+/* CONTENT CARDS */
 .card {
     background: #ddd6fe;
-    margin: 20px;
-    padding: 20px;
-    border-radius: 15px;
+    width: calc(100% - 40px);
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 35px 25px;
+    border-radius: 25px;
     text-align: center;
-    scroll-margin-top: 60px;
+    scroll-margin-top: 80px;
+    overflow: hidden;
 }
 
 .card h2 {
+    font-size: 30px;
     margin-top: 15px;
+    margin-bottom: 25px;
 }
 
+.card p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* LEFT CONTENT */
 .left {
     text-align: left;
 }
 
 .left ul {
     list-style: disc;
-    padding-left: 20px;
+    padding-left: 25px;
+    font-size: 20px;
+    line-height: 1.8;
 }
 
+/* PROFILE PICTURE */
 .profile-pic {
-    width: 180px;
-    height: 180px;
-    border-radius: 20px;
-    object-fit: cover;
     display: block;
-    margin: 0 auto;
+    width: 200px;
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    margin: 0 auto 25px;
 }
 
+/* CONTACT SECTION */
 .contact-box {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
     text-align: left;
 }
 
 .contact-row {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 18px;
+    margin: 20px 0;
+    width: 100%;
+    min-width: 0;
     text-align: left;
-    margin: 12px 0;
-    justify-content: flex-start;
 }
 
 .icon {
     background: white;
-    width: 40px;
-    height: 40px;
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 20px;
+    font-size: 25px;
     flex-shrink: 0;
 }
 
@@ -92,22 +150,130 @@ body {
     background: #1877F2;
     color: white;
     font-weight: bold;
-    font-size: 22px;
+    font-size: 30px;
 }
 
 .contact-link {
     color: black;
     text-decoration: none;
+    font-size: 18px;
+    overflow-wrap: anywhere;
 }
 
 .fb-link {
     color: blue;
     text-decoration: underline;
+    font-size: 18px;
 }
 
+/* FOOTER */
 .footer {
     background: #333;
     color: #c4b5fd;
     text-align: center;
-    padding: 15px;
+    padding: 20px 15px;
+    font-size: 16px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    .header {
+        padding: 45px 15px 35px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .header p {
+        font-size: 17px;
+    }
+
+    .nav {
+        gap: 5px;
+        padding: 12px 3px;
+    }
+
+    .nav a {
+        font-size: 16px;
+        padding: 5px 8px;
+        margin: 0;
+    }
+
+    .card {
+        width: calc(100% - 40px);
+        margin: 25px auto;
+        padding: 30px 20px;
+        border-radius: 25px;
+    }
+
+    .card h2 {
+        font-size: 27px;
+    }
+
+    .card p {
+        font-size: 18px;
+    }
+
+    .left ul {
+        font-size: 18px;
+    }
+
+    .profile-pic {
+        width: 180px;
+        height: 180px;
+    }
+
+    .contact-box {
+        width: 100%;
+    }
+
+    .contact-row {
+        gap: 12px;
+        margin: 18px 0;
+    }
+
+    .icon {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        font-size: 22px;
+    }
+
+    .fb-icon {
+        font-size: 27px;
+    }
+
+    .contact-link,
+    .fb-link {
+        font-size: 16px;
+    }
+
+    .footer {
+        font-size: 14px;
+    }
+}
+
+/* SMALL MOBILE */
+@media screen and (max-width: 360px) {
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .card {
+        width: calc(100% - 30px);
+        padding: 25px 15px;
+    }
+
+    .contact-link,
+    .fb-link {
+        font-size: 14px;
+    }
 }

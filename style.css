@@ -55,9 +55,9 @@ body {
 }
 
 .profile-pic {
-    width: 200px;
-    height: 200px;
-    border-radius: 200px;
+    width: 180px;
+    height: 180px;
+    border-radius: 20px;
     object-fit: cover;
     display: block;
     margin: 0 auto;
